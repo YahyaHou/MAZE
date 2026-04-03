@@ -18,63 +18,63 @@ export const THEMES: Record<string, MazeTheme> = {
   cyberpunk: {
     playerColor: chalk.magentaBright.bold,
     gateColor: chalk.yellowBright,
-    ghostColor: chalk.cyanBright.bold, // Electric Blue ghost
+    ghostColor: chalk.cyanBright.bold,
     wallColor: chalk.blue,
     wallChar: "▓"
   },
   deepSea: {
     playerColor: chalk.cyanBright,
     gateColor: chalk.white.bold,
-    ghostColor: chalk.blueBright, // Deep Blue ghost
+    ghostColor: chalk.blueBright,
     wallColor: chalk.blue.dim,
     wallChar: "░"
   },
   forest: {
     playerColor: chalk.whiteBright,
     gateColor: chalk.magenta.dim,
-    ghostColor: chalk.yellow, // "Firefly" yellow ghost
+    ghostColor: chalk.yellow,
     wallColor: chalk.green,
     wallChar: "♣"
   },
   midnightGold: {
     playerColor: chalk.yellowBright.bold,
     gateColor: chalk.white.underline,
-    ghostColor: chalk.redBright, // Dangerous red ghost
+    ghostColor: chalk.redBright,
     wallColor: chalk.gray,
     wallChar: "█"
   },
   hacker: {
     playerColor: chalk.greenBright.bold,
     gateColor: chalk.white,
-    ghostColor: chalk.green, // Matrix-green ghost
+    ghostColor: chalk.green,
     wallColor: chalk.green.dim,
     wallChar: "▒"
   },
   inferno: {
     playerColor: chalk.redBright.bold,
     gateColor: chalk.yellow.bold,
-    ghostColor: chalk.white, // White-hot ghost
+    ghostColor: chalk.white,
     wallColor: chalk.red.dim,
     wallChar: "╬"
   },
   vaporwave: {
     playerColor: chalk.cyan.bold,
     gateColor: chalk.whiteBright,
-    ghostColor: chalk.magentaBright, // Pink ghost
+    ghostColor: chalk.magentaBright,
     wallColor: chalk.magenta.dim,
     wallChar: "░"
   },
   arctic: {
     playerColor: chalk.blueBright.bold,
     gateColor: chalk.cyan,
-    ghostColor: chalk.white.bold, // Icy white ghost
+    ghostColor: chalk.white.bold,
     wallColor: chalk.white,
     wallChar: "❄"
   },
   monarchy: {
     playerColor: chalk.yellow.bold,
     gateColor: chalk.redBright,
-    ghostColor: chalk.blueBright, // Royal blue ghost
+    ghostColor: chalk.blueBright,
     wallColor: chalk.magenta,
     wallChar: "█"
   }
